@@ -4,11 +4,11 @@ An AI-powered product discovery and recommendation system that combines **semant
 
 Built using **Sentence Transformers**, **FAISS**, **Hugging Face Transformers**, and **Streamlit**.
 
-![Dashboard](assets/Main UI.png)
+![Dashboard](assets/main-ui.png)
 
 ---
 
-##  Features
+## Features
 
 ### Semantic Product Search
 Search using natural language instead of exact keywords.
@@ -25,7 +25,7 @@ Examples:
 
 ### Vector Search with FAISS
 
-![Search](assets/Search.png)
+![Search](assets/search.png)
 
 Product descriptions are converted into embeddings using **Sentence Transformers** and indexed using **FAISS** for fast semantic retrieval.
 
@@ -71,13 +71,13 @@ Instead of reading hundreds of reviews, users receive an AI-generated summary hi
 - Common complaints
 - Overall customer opinion
 
-![](assets/AI Review.png)
+![AI Review Summary](assets/ai-review.png)
 
-![](assets/Selected Product.png)
+![Selected Product](assets/selected-product.png)
 
 ---
 
-# 🏗 Project Architecture
+## Project Architecture
 
 ```
 User Query
@@ -109,7 +109,7 @@ Best Product
 
 ---
 
-# Tech Stack
+## Tech Stack
 
 ### AI / Machine Learning
 
@@ -133,7 +133,7 @@ Best Product
 
 ---
 
-# Project Structure
+## Project Structure
 
 ```
 Amazon-Product-Intelligence
@@ -166,12 +166,12 @@ Amazon-Product-Intelligence
 
 ---
 
-# Installation
+## Installation
 
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/Amazon-Product-Intelligence.git
+git clone https://github.com/holy182/Amazon-Product-Intelligence.git
 
 cd Amazon-Product-Intelligence
 ```
@@ -210,7 +210,7 @@ streamlit run streamlit_app.py
 
 ---
 
-# Example Searches
+## Example Searches
 
 - Gaming headset
 - Wireless earbuds
@@ -225,7 +225,7 @@ streamlit run streamlit_app.py
 
 ---
 
-# Dataset
+## Dataset
 
 This project uses the **Amazon Products and Reviews Dataset**, containing product metadata and customer reviews.
 
@@ -240,16 +240,16 @@ The dataset includes:
 - Customer reviews
 - Product images
 - Product links
----
+
 ---
 
-# License
+## License
 
 This project is licensed under the MIT License.
 
 ---
 
-# Author
+## Author
 
 **Brijesh Chettri**
 
