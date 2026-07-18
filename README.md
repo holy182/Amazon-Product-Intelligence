@@ -25,7 +25,7 @@ Examples:
 
 ### Vector Search with FAISS
 
-![search](assets/search.png)
+![Search](assets/Search.png)
 
 Product descriptions are converted into embeddings using **Sentence Transformers** and indexed using **FAISS** for fast semantic retrieval.
 
