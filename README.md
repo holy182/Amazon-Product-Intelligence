@@ -1,10 +1,10 @@
-# 🛒 Amazon Product Intelligence
+# Amazon Product Intelligence
 
 An AI-powered product discovery and recommendation system that combines **semantic search**, **vector similarity search**, **hybrid ranking**, **product recommendations**, **sentiment analysis**, and **AI-generated review summaries** to help users find relevant Amazon products using natural language.
 
 Built using **Sentence Transformers**, **FAISS**, **Hugging Face Transformers**, and **Streamlit**.
 
-![Dashboard](assets/main-ui.png)
+![main](assets/main.png)
 
 ---
 
@@ -25,7 +25,7 @@ Examples:
 
 ### Vector Search with FAISS
 
-![Search](assets/search.png)
+![search](assets/search.png)
 
 Product descriptions are converted into embeddings using **Sentence Transformers** and indexed using **FAISS** for fast semantic retrieval.
 
@@ -71,9 +71,9 @@ Instead of reading hundreds of reviews, users receive an AI-generated summary hi
 - Common complaints
 - Overall customer opinion
 
-![AI Review Summary](assets/ai-review.png)
+![AI Review Summary](assets/review.png)
 
-![Selected Product](assets/selected-product.png)
+![Selected Product](assets/product.png)
 
 ---
 
